@@ -7,7 +7,7 @@ Private umbrella catalog for the **11** repositories in the SudarshanTechLabs **
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
 | [AppWhoosh](https://github.com/SUDARSHANCHAUDHARI/AppWhoosh) | AI-powered macOS CLI release pipeline for Android & iOS apps — build, package, validate, and deploy from one command | JavaScript | Public |
-| [AutoStackAI](https://github.com/SUDARSHANCHAUDHARI/AutoStackAI) | Detect your project stack and install matching AI skills, prompts, and workflow templates in one command | TypeScript | Public |
+| [AutoStackAI](https://github.com/SUDARSHANCHAUDHARI/AutoStackAI) | Detect your project stack and install matching AI skills, prompts, and workflow templates in one command | JavaScript | Public |
 | [CodeMesh](https://github.com/SUDARSHANCHAUDHARI/CodeMesh) | Local-first AI developer workspace for managing repos, knowledge, coding-agent memory, and context capsules. | TypeScript | Public |
 | [Commitr](https://github.com/SUDARSHANCHAUDHARI/Commitr) | Writes a conventional-commit message from your staged diff. | Python | Private |
 | [ContextOPS](https://github.com/SUDARSHANCHAUDHARI/ContextOPS) | Local-first workflow intelligence for AI coding tools — analyze token/cost waste and replay sessions | TypeScript | Public |
