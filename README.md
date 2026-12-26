@@ -9,13 +9,13 @@ Private umbrella catalog for the **11** repositories in the SudarshanTechLabs **
 | [AppWhoosh](https://github.com/SUDARSHANCHAUDHARI/AppWhoosh) | AI-powered macOS CLI release pipeline for Android & iOS apps — build, package, validate, and deploy from one command | JavaScript | Public |
 | [AutoStackAI](https://github.com/SUDARSHANCHAUDHARI/AutoStackAI) | Detect your project stack and install matching AI skills, prompts, and workflow templates in one command | JavaScript | Public |
 | [CodeMesh](https://github.com/SUDARSHANCHAUDHARI/CodeMesh) | Local-first AI developer workspace for managing repos, knowledge, coding-agent memory, and context capsules. | TypeScript | Public |
-| [Commitr](https://github.com/SUDARSHANCHAUDHARI/Commitr) | Writes a conventional-commit message from your staged diff. | Python | Private |
+| [Commitr](https://github.com/SUDARSHANCHAUDHARI/Commitr) | Writes a conventional-commit message from your staged diff. | Python | Public |
 | [ContextOPS](https://github.com/SUDARSHANCHAUDHARI/ContextOPS) | Local-first workflow intelligence for AI coding tools — analyze token/cost waste and replay sessions | TypeScript | Public |
 | [DevBrainOS](https://github.com/SUDARSHANCHAUDHARI/DevBrainOS) | Local-first, multi-agent AI that understands your entire codebase — persistent memory via Ollama + SQLite | TypeScript | Public |
-| [Lockr](https://github.com/SUDARSHANCHAUDHARI/Lockr) | Explains a lockfile diff in plain English. | Python | Private |
+| [Lockr](https://github.com/SUDARSHANCHAUDHARI/Lockr) | Explains a lockfile diff in plain English. | Python | Public |
 | [MakeStorage](https://github.com/SUDARSHANCHAUDHARI/MakeStorage) | MakeStorage — Storage management and file organization utility | Shell | Public |
 | [PushyUncommit](https://github.com/SUDARSHANCHAUDHARI/PushyUncommit) | Sync all your git repos in one command — find unpushed commits and uncommitted changes across every repo | Python | Private |
-| [TodoHarvest](https://github.com/SUDARSHANCHAUDHARI/TodoHarvest) | Collects every TODO, FIXME, HACK and XXX across many repos into one list. | Python | Private |
+| [TodoHarvest](https://github.com/SUDARSHANCHAUDHARI/TodoHarvest) | Collects every TODO, FIXME, HACK and XXX across many repos into one list. | Python | Public |
 | [TokenOPS](https://github.com/SUDARSHANCHAUDHARI/TokenOPS) | AI cost optimization & context-compression engine — cut token spend across AI coding workflows | TypeScript | Public |
 
 ## Catalog policy
