@@ -1,6 +1,8 @@
 # CLI Projects Catalog
 
-Private umbrella catalog for the **11** repositories in the SudarshanTechLabs **CLI Projects** category.
+Catalog of the **11** repositories in the SudarshanTechLabs **CLI Projects** category.
+
+Links to repositories marked **Private** open only for the owner. Other visitors see GitHub's "404" page.
 
 ## Repositories
 
